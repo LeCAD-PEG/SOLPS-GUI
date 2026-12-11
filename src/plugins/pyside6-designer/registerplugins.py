@@ -20,6 +20,7 @@ from tangentplugin import TangentPlugin
 from adjointplugin import AdjointPlugin
 from optimizationplugin import OptimizationPlugin
 from uqplugins import UQSetupPlugin, UQRunsPlugin, UQAnalysisPlugin, UQPlotPlugin
+from goatoptionsplugin import GOAToptionsPlugin
 
 from PySide6.QtDesigner import QPyDesignerCustomWidgetCollection
 
@@ -49,3 +50,4 @@ if __name__ == '__main__':
     QPyDesignerCustomWidgetCollection.addCustomWidget(UQRunsPlugin())
     QPyDesignerCustomWidgetCollection.addCustomWidget(UQAnalysisPlugin())
     QPyDesignerCustomWidgetCollection.addCustomWidget(UQPlotPlugin())
+    QPyDesignerCustomWidgetCollection.addCustomWidget(GOAToptionsPlugin())
